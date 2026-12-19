@@ -1,0 +1,57 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>DROPZONE X</title>
+<style>
+*{box-sizing:border-box}
+body{margin:0;background:#080d18;color:#fff;font-family:Arial,sans-serif}
+header{padding:22px 18px;background:#111c30;border-bottom:1px solid #263751}
+.logo{font-size:25px;font-weight:900;color:#55baff}
+header p{font-size:11px;color:#91a7c4;letter-spacing:2px}
+main{padding:18px;max-width:700px;margin:auto}
+.status{background:#14243a;padding:17px;border-radius:14px;margin-bottom:20px}
+.status small{color:#8da8c9}
+.status h2{margin:8px 0;color:#55baff}
+.grid{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.card{background:#14243a;border:1px solid #263c59;border-radius:14px;padding:19px 12px;min-height:105px;cursor:pointer}
+.card span{font-size:25px}
+.card h3{font-size:13px;margin:12px 0 0}
+.card:active{background:#23466a}
+h2.section{font-size:17px;margin:25px 0 13px}
+footer{text-align:center;color:#7187a5;font-size:11px;padding:30px}
+</style>
+</head>
+<body>
+<header>
+<div class="logo">DROPZONE X</div>
+<p>ESPORTS BROADCASTING SYSTEM</p>
+</header>
+<main>
+<div class="status">
+<small>BROADCAST STATUS</small>
+<h2>● OFFLINE</h2>
+<small>No active match</small>
+</div>
+<h2 class="section">CONTROL CENTER</h2>
+<div class="grid">
+<div class="card" onclick="openPage('Tournament')"><span>🏆</span><h3>TOURNAMENT</h3></div>
+<div class="card" onclick="openPage('Broadcast')"><span>📡</span><h3>BROADCAST</h3></div>
+<div class="card" onclick="openPage('Live Score')"><span>📊</span><h3>LIVE SCORE</h3></div>
+<div class="card" onclick="openPage('Team Manager')"><span>👥</span><h3>TEAM MANAGER</h3></div>
+<div class="card" onclick="openPage('Kill Feed')"><span>🎯</span><h3>KILL FEED</h3></div>
+<div class="card" onclick="openPage('Streaming')"><span>▶️</span><h3>STREAMING</h3></div>
+<div class="card" onclick="openPage('Player Stats')"><span>👤</span><h3>PLAYER STATS</h3></div>
+<div class="card" onclick="openPage('Settings')"><span>⚙️</span><h3>SETTINGS</h3></div>
+</div>
+</main>
+<footer>DROPZONE X • MOBILE BROADCAST CONTROL</footer>
+<script>
+function openPage(name){
+alert(name+" module will be added in the next development step.");
+}
+</script>
+</body>
+</html>
