@@ -1,0 +1,223 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>DROPZONE X - BROADCAST</title>
+
+<style>
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  background: #080b14;
+  color: white;
+  font-family: Arial, sans-serif;
+  padding: 18px;
+}
+
+.header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background: #121a2b;
+  border: 1px solid #263b60;
+  padding: 16px;
+  border-radius: 10px;
+  margin-bottom: 15px;
+}
+
+.logo {
+  color: #39a9ff;
+  font-size: 23px;
+  font-weight: bold;
+}
+
+.live {
+  color: #ff4545;
+  font-weight: bold;
+}
+
+.match {
+  text-align: center;
+  background: #101a2d;
+  border: 1px solid #28436d;
+  padding: 12px;
+  margin-bottom: 15px;
+  border-radius: 10px;
+}
+
+.match h2 {
+  color: #42b4ff;
+  margin-bottom: 5px;
+}
+
+.layout {
+  display: grid;
+  grid-template-columns: 1fr 2fr 1fr;
+  gap: 12px;
+}
+
+.panel {
+  background: #111827;
+  border: 1px solid #263c5d;
+  border-radius: 10px;
+  padding: 13px;
+  min-width: 0;
+}
+
+.panel h3 {
+  color: #42b4ff;
+  font-size: 15px;
+  margin-bottom: 15px;
+  border-bottom: 1px solid #263c5d;
+  padding-bottom: 10px;
+}
+
+.team {
+  display: flex;
+  justify-content: space-between;
+  padding: 12px 5px;
+  border-bottom: 1px solid #263044;
+  font-size: 13px;
+}
+
+.game {
+  min-height: 310px;
+  background: linear-gradient(135deg,#14233d,#080d18);
+  border: 2px dashed #36557e;
+  border-radius: 10px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  padding: 20px;
+}
+
+.game h2 {
+  color: #42b4ff;
+  font-size: 28px;
+  margin-bottom: 12px;
+}
+
+.game p {
+  color: #aabbd3;
+  line-height: 1.7;
+}
+
+.kill {
+  color: #ff5656;
+  font-size: 13px;
+  padding: 11px 4px;
+  border-bottom: 1px solid #263044;
+}
+
+.bottom {
+  display: grid;
+  grid-template-columns: repeat(4,1fr);
+  gap: 10px;
+  margin-top: 15px;
+}
+
+.stat {
+  background: #121a2b;
+  border: 1px solid #263b60;
+  border-radius: 9px;
+  padding: 15px 5px;
+  text-align: center;
+}
+
+.stat strong {
+  display: block;
+  color: #42b4ff;
+  font-size: 25px;
+}
+
+.stat small {
+  color: #aabbd3;
+  font-size: 10px;
+}
+
+.footer {
+  text-align: center;
+  color: #72839e;
+  margin-top: 20px;
+  font-size: 12px;
+}
+
+@media(max-width:650px) {
+  body { padding: 8px; }
+  .layout { grid-template-columns: 1fr 1fr; }
+  .game { grid-column: 1 / -1; grid-row: 1; min-height: 220px; }
+  .bottom { grid-template-columns: repeat(2,1fr); }
+  .logo { font-size: 18px; }
+}
+</style>
+</head>
+
+<body>
+
+<header class="header">
+  <div class="logo">DROPZONE X</div>
+  <div class="live">● LIVE BROADCAST</div>
+</header>
+
+<section class="match">
+  <h2>FREE FIRE TOURNAMENT</h2>
+  <p>MATCH 01 &nbsp; | &nbsp; BERMUDA</p>
+</section>
+
+<main class="layout">
+
+  <section class="panel">
+    <h3>TEAM STATUS</h3>
+    <div class="team"><span>TEAM ALPHA</span><b>4</b></div>
+    <div class="team"><span>TEAM BRAVO</span><b>4</b></div>
+    <div class="team"><span>TEAM DELTA</span><b>3</b></div>
+    <div class="team"><span>TEAM OMEGA</span><b>4</b></div>
+    <div class="team"><span>TEAM ELITE</span><b>2</b></div>
+  </section>
+
+  <section class="game">
+    <h2>DROPZONE X</h2>
+    <p>GAMEPLAY SCREEN</p>
+    <p>Connect your OBS gameplay capture here.</p>
+  </section>
+
+  <section class="panel">
+    <h3>KILL FEED</h3>
+    <div class="kill">TEAM ALPHA ELIMINATED PLAYER</div>
+    <div class="kill">TEAM BRAVO ELIMINATED PLAYER</div>
+    <div class="kill">TEAM DELTA ELIMINATED PLAYER</div>
+    <div class="kill">WAITING FOR MATCH...</div>
+  </section>
+
+  <section class="panel">
+    <h3>TEAM RANKING</h3>
+    <div class="team"><b>01 ALPHA</b><b>25</b></div>
+    <div class="team"><b>02 BRAVO</b><b>20</b></div>
+    <div class="team"><b>03 DELTA</b><b>16</b></div>
+    <div class="team"><b>04 OMEGA</b><b>12</b></div>
+    <div class="team"><b>05 ELITE</b><b>08</b></div>
+  </section>
+
+</main>
+
+<section class="bottom">
+  <div class="stat"><strong>0</strong><small>TOTAL KILLS</small></div>
+  <div class="stat"><strong>81</strong><small>TOTAL POINTS</small></div>
+  <div class="stat"><strong>01</strong><small>MATCH</small></div>
+  <div class="stat"><strong>13</strong><small>ALIVE PLAYERS</small></div>
+</section>
+
+<footer class="footer">
+  DROPZONE X • ESPORTS BROADCAST
+</footer>
+
+</body>
+</html>
